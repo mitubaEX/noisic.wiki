@@ -7,3 +7,5 @@ Welcome to the noisic wiki!
 ## 問題
 - playerで再生すると著作権で弾かれる
     - playerで再生しない案件があるか
+
+- chrome拡張・・・
